@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+.DS_Store
+.env
+venv/
+.idea/
+.vscode/
+# Ignore generated plots but keep directory structure if needed
+media/*.png
+media/plots/
+# potentially ignore large datasets if they exist, but keeping data for now
